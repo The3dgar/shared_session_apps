@@ -1,0 +1,15 @@
+<header
+  [ngClass]="{ 'admin-theme': userRole === 'admin', 'user-theme': userRole === 'user' }"
+>
+  <div class="logo">Fundo</div>
+
+  <span *ngIf="userRole === 'admin'">Logged as Admin {{ userName }}</span>
+
+  <button class="back-btn" (click)="goBackToHome()">
+    {{ userRole === 'admin' ? 'Back to App' : 'Go to Dashboard' }}
+  </button>
+</header>
+
+<main>
+  <h1>{{ userRole === 'admin' ? 'Hello Super Admin' : 'Agreement' }}</h1>
+</main>

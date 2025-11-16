@@ -1,0 +1,19 @@
+<header class="admin-header">
+  <h2 class="header-title">Admin Dashboard</h2>
+  <div class="header-info">
+    <span
+      >Welcome, <strong>{{ adminName }}</strong></span
+    >
+    <button (click)="logout()" class="logout-btn">Logout</button>
+  </div>
+</header>
+
+<main class="dashboard-content">
+  <h3 class="app-list-title">Applications</h3>
+
+  <div class="app-list-container">
+    <div *ngFor="let app of applications" class="app-card" (click)="goToUserApp(app.id)">
+    {{ app.name }}
+    </div>
+  </div>
+</main>

@@ -1,0 +1,61 @@
+header {
+  width: 100%;
+  color: white;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  border-radius: 0;
+  gap: 20px;
+}
+
+main {
+
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  font-family: sans-serif;
+
+  background: linear-gradient(to right, #32a4ff, #8ac7ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+ 
+  color: #32a4ff;
+}
+
+.admin-theme {
+  background: #fdb833;
+}
+
+.admin-theme span {
+  font-size: 16px;
+  font-weight: 500;
+  flex-grow: 1;
+  color: #fff;
+}
+
+.user-theme {
+  background: #000;
+  color: white;
+}
+
+.back-btn {
+  background: #4b0082;
+  color: white;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}
