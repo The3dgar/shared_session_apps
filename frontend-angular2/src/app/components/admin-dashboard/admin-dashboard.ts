@@ -38,7 +38,7 @@ export class AdminDashboardComponent implements OnInit {
       return alert('This app is not connected');
     }
 
-    const redirectionUrl = `${this.ANGULAR1_BASE_URL}/dashboard`;
+    const redirectionUrl = `${this.ANGULAR1_BASE_URL}`;
 
     window.location.href = redirectionUrl;
   }

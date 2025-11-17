@@ -1,0 +1,131 @@
+{
+	"info": {
+		"_postman_id": "31ba7c69-6936-4402-a199-d06662e30d36",
+		"name": "shared_session",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "7751281"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "me",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5065/auth/me",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5065",
+							"path": [
+								"auth",
+								"me"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login basic",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"phone\": \"+56123456789\",\n    \"otp\": \"123456\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5065/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5065",
+							"path": [
+								"auth",
+								"login"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST http://localhost:5065/auth/login \\\n  -H \"Content-Type: application/json\" \\\n  -c cookies.txt \\\n  -d '{\"phone\":\"123456789\", \"otp\":\"9999\"}'\n"
+					},
+					"response": []
+				},
+				{
+					"name": "login admin",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\t\"email\": \"admin@test.com\",\n\t\"password\": \"admin123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5065/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5065",
+							"path": [
+								"auth",
+								"login"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST http://localhost:5065/auth/login \\\n  -H \"Content-Type: application/json\" \\\n  -c cookies.txt \\\n  -d '{\"email\":\"admin@test.com\", \"password\":\"admin123\"}'\n"
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Cookie",
+								"value": "cookies.txt"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5065/auth/logout",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5065",
+							"path": [
+								"auth",
+								"logout"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST http://localhost:5065/auth/logout \\\n  -b cookies.txt\n"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

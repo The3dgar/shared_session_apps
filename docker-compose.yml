@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  backend:
+    container_name: backend-dotnet
+    build:
+      context: ./backend-dotnet
+      dockerfile: Dockerfile
+    ports:
+      - '5065:8080'
+    restart: always
+
+  nextjs:
+    container_name: frontend-nextjs
+    build:
+      context: ./frontend-nextjs
+      dockerfile: Dockerfile
+    ports:
+      - '3000:3000'
+    restart: always
+    depends_on:
+      - backend
+
+  angular1:
+    container_name: frontend-angular1
+    build:
+      context: ./frontend-angular1
+      dockerfile: Dockerfile
+    ports:
+      - '4200:80'
+    restart: always
+    depends_on:
+      - backend
+
+  angular2:
+    container_name: frontend-angular2
+    build:
+      context: ./frontend-angular2
+      dockerfile: Dockerfile
+    ports:
+      - '4201:80'
+    restart: always
+    depends_on:
+      - backend
